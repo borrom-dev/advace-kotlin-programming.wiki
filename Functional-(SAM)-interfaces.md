@@ -27,7 +27,10 @@ So instead of creating a class that implements a functional interface manually, 
 ```
 ** Using SAM
 
+```kotlin
 val isEven = IntPredicate { i % 2 == 0}
+
+```
 
 # II. Functional interfaces vs. Type alias
 
